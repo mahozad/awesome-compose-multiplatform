@@ -76,6 +76,7 @@
 | ⭐18   | [TMPlayer](https://github.com/dracu-lah/TMPlayer) | Open-source Telegram video player for Android TV and Desktop |
 | ⭐18   | [Tuvora](https://github.com/paradox-kush/TuvoraMobile) | IPTV and media player for Android, iOS, Android TV, Apple TV and desktop |
 | ⭐0    | [Remote Compose Storybook](https://github.com/ardmn/remote-compose-storybook) | Live catalog of Jetpack Remote Compose components, running on Kotlin/Wasm |
+| ⭐0   | [Fana Cumik](https://github.com/MasFana/FanaCumik-App) | Open-source manga and webtoon reader for Android, Desktop, and Web (Wasm) |
 
 <br>
 
