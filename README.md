@@ -85,6 +85,7 @@
 | ⭐1400 | [Compose Hot Reload](https://github.com/JetBrains/compose-hot-reload) | Iterate on your Compose UIs faster |
 | ⭐10   | [Compose EXE Manifest](https://github.com/mahozad/compose-exe-manifest) | Embed a manifest in the app exe file on Windows |
 | ⭐30   | [Vlc Setup](https://github.com/mahozad/vlc-setup) | Embed VLC for vlcj |
+| ⭐2 | [RN2KMP](https://rn2kmp.dev/) | Render Compose Multiplatform views in existing React Native apps on Android and iOS |
 
 <br>
 
