@@ -78,6 +78,7 @@
 | ⭐18   | [Tuvora](https://github.com/paradox-kush/TuvoraMobile) | IPTV and media player for Android, iOS, Android TV, Apple TV and desktop |
 | ⭐0    | [Remote Compose Storybook](https://github.com/ardmn/remote-compose-storybook) | Live catalog of Jetpack Remote Compose components, running on Kotlin/Wasm |
 | ⭐0   | [Fana Cumik](https://github.com/MasFana/FanaCumik-App) | Open-source manga and webtoon reader for Android, Desktop, and Web (Wasm) |
+| ⭐0    | [Med Herb Lens](https://github.com/trientran/oriental-herb-lens) | Offline plant identification and on-device training of your own plant identifier (Android, iOS, web) |
 
 <br>
 
