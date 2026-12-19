@@ -80,6 +80,7 @@
 | ⭐0   | [Fana Cumik](https://github.com/MasFana/FanaCumik-App) | Open-source manga and webtoon reader for Android, Desktop, and Web (Wasm) |
 | ⭐0    | [Med Herb Lens](https://github.com/trientran/oriental-herb-lens) | Offline plant identification and on-device training of your own plant identifier (Android, iOS, web) |
 | ⭐0    | [Noteelus](https://github.com/Noteelus/Noteelus) | Offline-first Markdown notes app with live math tables, charts, 2D/3D offline maps, Spaces, and encrypted vaults (macOS, Windows, Android) |
+| ⭐1    | [Pin](https://github.com/Sonnik73/Pin) | Offline task planner and habit tracker with shared Markdown files (Android, Windows) |
 
 <br>
 
