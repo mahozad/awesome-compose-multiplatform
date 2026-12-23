@@ -24,6 +24,7 @@
 | ⭐1    | [kmp-webview](https://github.com/HarlonWang/kmp-webview) | WebView with built-in TopAppBar, bottom navigation, JS bridge and file/camera support |
 | ⭐0   | [Stipple](https://github.com/jantursky/stipple) | Dithered UI: a dither engine, modifiers and ready-made components |
 | ⭐4   | [Domposable](https://github.com/samuolis/domposable) | Shared Compose components that render native UI on Android and iOS and semantic HTML on the web |
+| ⭐2   | [Kui](https://github.com/tszones/kui) | Components for Compose Multiplatform that a command copies into your project as source, without Material |
 
 <br>
 
