@@ -82,6 +82,7 @@
 | ⭐0    | [Med Herb Lens](https://github.com/trientran/oriental-herb-lens) | Offline plant identification and on-device training of your own plant identifier (Android, iOS, web) |
 | ⭐0    | [Noteelus](https://github.com/Noteelus/Noteelus) | Offline-first Markdown notes app with live math tables, charts, 2D/3D offline maps, Spaces, and encrypted vaults (macOS, Windows, Android) |
 | ⭐1    | [Pin](https://github.com/Sonnik73/Pin) | Offline task planner and habit tracker with shared Markdown files (Android, Windows) |
+| ⭐4    | [MagPlay](https://github.com/phj233/MagPlay) | Cross-platform magnet link parser and streaming player powered by C++ libtorrent 2.1.3 and Miuix Glass (Android, Desktop, iOS) |
 | ⭐2    | [BGM](https://github.com/Kuucheen/BGM) | Unofficial GitHub client with pull request reviews, Actions, repository settings and widgets (Android, iOS) |
 
 <br>
